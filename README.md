@@ -22,3 +22,19 @@ Atajos:
 - **F9**: salir.
 
 > Nota: este script utiliza `pynput` y requiere permisos de accesibilidad en macOS/Linux según tu entorno.
+
+## Crear un .exe en Windows
+
+1. Instala las dependencias de desarrollo:
+
+```bash
+pip install -r requirements-dev.txt
+```
+
+2. Genera el ejecutable (también puedes usar el script `build_windows.bat`):
+
+```bash
+pyinstaller --onefile --name autoclicker autoclicker.py
+```
+
+El ejecutable quedará en la carpeta `dist`.
